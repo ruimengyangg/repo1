@@ -1,0 +1,4 @@
+[ WARN:0@1.466] global onnx_importer.cpp:986 handleNode DNN/ONNX: missing dispatch map for domain='demo'
+[ERROR:0@1.469] global onnx_importer.cpp:1040 handleNode DNN/ONNX: ERROR during processing node with 1 inputs and 1 outputs: [Square]:(onnx_node!Square_0) from domain='demo'
+demo::Square import rejected: > Node [Square@demo]:(onnx_node!Square_0) parse error: OpenCV(4.13.0) /Users/xperience/GHA-OpenCV-Python/_work/opencv-python/opencv-python/opencv/modules/dnn/src/net_impl.hpp:108: error: (-2:Unspecified error) Can't create layer "onnx_node!Square_0" of type "demo.Square" in function 'getLayerInstance'
+Mul imported; output [[4.0, 0.0, 2.25]] matches torch.square

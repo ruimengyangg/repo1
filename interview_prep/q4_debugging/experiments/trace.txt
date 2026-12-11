@@ -1,0 +1,10 @@
+half input [2048.0, 1.0, -2048.0] max_abs 0.0
+half scale [2048.0, 1.0, -2048.0] max_abs 0.0
+half prefix_sum [2048.0, 2048.0, 0.0] max_abs 1.0
+half decision [False] max_abs 1.0
+first outside 0.25: ('prefix_sum', 1)
+mixed input [2048.0, 1.0, -2048.0] max_abs 0.0
+mixed scale [2048.0, 1.0, -2048.0] max_abs 0.0
+mixed prefix_sum [2048.0, 2049.0, 1.0] max_abs 0.0
+mixed decision [True] max_abs 0.0
+first outside 0.25: None

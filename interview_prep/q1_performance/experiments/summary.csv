@@ -1,0 +1,13 @@
+experiment,side,variant,p50_us,p95_us,Melements_per_s,p50_reduction_pct,max_abs_pair
+fusion,64,staged,1.458,1.542,2814.14,0,0
+fusion,64,fused,0.875,0.958,4721.75,39.9863,0
+layout,64,strided,3.625,3.708,1133.55,0,0
+layout,64,contiguous,0.542,0.584,7312.36,85.0483,0
+fusion,256,staged,54.792,55.583,1197.75,0,0
+fusion,256,fused,33.625,34.125,1945.55,38.6316,0
+layout,256,strided,323.791,359.667,221.382,0,0
+layout,256,contiguous,7.25,16.667,6558.08,97.7609,0
+fusion,1024,staged,390.833,496.167,2508.73,0,0
+fusion,1024,fused,232.291,282.75,4398.41,40.5652,0
+layout,1024,strided,8960.92,10001.2,115.679,0,0
+layout,1024,contiguous,149.458,235.458,6385.14,98.3321,0

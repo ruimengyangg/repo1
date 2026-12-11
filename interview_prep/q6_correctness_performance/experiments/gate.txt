@@ -1,0 +1,4 @@
+fusion ACCEPT  paired gain interval 39.43..41.30%
+incorrect REJECT_WRONG 
+complex KEEP_BASELINE  paired gain interval 1.00..1.00%
+noisy INCONCLUSIVE  paired gain interval -6.00..15.00%
